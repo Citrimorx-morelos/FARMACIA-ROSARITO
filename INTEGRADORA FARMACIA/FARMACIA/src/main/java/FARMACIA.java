@@ -27,7 +27,7 @@ public class FARMACIA {
     static int totalVentas = 0;
 
 
-    static String[] usuarios = {"empleado 1", "empleado 2"};
+    static String[] usuarios = {"empleado1", "empleado2"};
     static String[] contrasenas = {"1234", "5678"};
 
 
@@ -70,7 +70,7 @@ public class FARMACIA {
             if (accesoCorrecto) {
                 break;
             } else {
-                System.out.println("Datos incorrectos. Intento " + intento + " de 3.\n");
+                System.out.println("Datos incorrectos. Intento " + intento + " de 3.");
             }
         }
 
@@ -91,7 +91,7 @@ public class FARMACIA {
             System.out.println("1. Registrar medicamento");
             System.out.println("2. Buscar medicamento");
             System.out.println("3. Modificar medicamento");
-            System.out.println("4. Hacer venta");
+            System.out.println("4. Generar venta");
             System.out.println("5. Ver reportes");
             System.out.println("6. Cerrar sesion");
             System.out.print("Elige una opcion: ");
