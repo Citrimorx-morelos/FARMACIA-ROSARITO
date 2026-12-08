@@ -31,7 +31,7 @@ public class FARMACIA {
     static String[] contrasenas = {"1234", "5678"};
 
 
-    static String nombreFarmacia = "Farmacia Central";
+    static String nombreFarmacia = "Farmacia Rosarito";
     static double ivaPorcentaje = 0.16;
     static double descuentoInapam = 0.10;
 
